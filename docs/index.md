@@ -2,15 +2,46 @@
 layout: default
 ---
 
-## Updated on 2026.12.01
+## Updated on 2026.12.06
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Text-to-Motion
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|null|
+|**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977](http://arxiv.org/abs/2612.05977)|null|
+|**2026-12-03**|**More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions**|Prajwal Gatti et.al.|[2612.05906](http://arxiv.org/abs/2612.05906)|null|
+|**2026-12-03**|**Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing**|Sen Yan et.al.|[2612.05689](http://arxiv.org/abs/2612.05689)|null|
+|**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|Yuwei Gui et.al.|[2612.05191](http://arxiv.org/abs/2612.05191)|null|
+|**2026-12-03**|**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**|Geon Yeong Park et.al.|[2612.05086](http://arxiv.org/abs/2612.05086)|null|
+|**2026-12-03**|**What to Cache for Consistent Autoregressive Video Generation**|Yishan Huang et.al.|[2612.04959](http://arxiv.org/abs/2612.04959)|null|
+|**2026-12-02**|**The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation**|Hebao Zhu et.al.|[2612.04640](http://arxiv.org/abs/2612.04640)|null|
+|**2026-12-02**|**Homogeneous Analysis of the Most Distant Old Open Cluster Berkeley 29**|Seliz Koç et.al.|[2612.04173](http://arxiv.org/abs/2612.04173)|null|
+|**2026-12-02**|**The shape and stability of fluid interfaces in two-phase porous-media flow**|Mathias Klahn et.al.|[2612.03611](http://arxiv.org/abs/2612.03611)|null|
+|**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|null|
+|**2026-12-02**|**Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics**|Xin Li et.al.|[2612.03471](http://arxiv.org/abs/2612.03471)|null|
+|**2026-12-02**|**KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation**|Yu Zhang et.al.|[2612.03219](http://arxiv.org/abs/2612.03219)|null|
+|**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Aathman Tharmasanthiran et.al.|[2612.02981](http://arxiv.org/abs/2612.02981)|null|
+|**2026-12-02**|**ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis**|Shuocheng Yang et.al.|[2612.02961](http://arxiv.org/abs/2612.02961)|null|
+|**2026-12-01**|**You Better Be Sure: Evaluating Corrective Input Text on Driving-Based VLA Models**|Christopher Salas et.al.|[2612.02825](http://arxiv.org/abs/2612.02825)|null|
+|**2026-12-01**|**MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models**|Raphi Kang et.al.|[2612.02737](http://arxiv.org/abs/2612.02737)|null|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Maksat Kengeskanov et.al.|[2612.02450](http://arxiv.org/abs/2612.02450)|null|
+|**2026-12-01**|**SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents**|Minkyeong Jeon et.al.|[2612.02447](http://arxiv.org/abs/2612.02447)|null|
+|**2026-12-02**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Sreehari Rajan et.al.|[2612.02234](http://arxiv.org/abs/2612.02234)|null|
+|**2026-12-01**|**Selecting Brownian local maxima using slopes**|Christophe Leuridan et.al.|[2612.02059](http://arxiv.org/abs/2612.02059)|null|
+|**2026-12-01**|**RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation**|Wenshuo Chen et.al.|[2612.02003](http://arxiv.org/abs/2612.02003)|null|
+|**2026-12-01**|**Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs**|Finn Rasmus Schäfer et.al.|[2612.01612](http://arxiv.org/abs/2612.01612)|null|
+|**2026-12-01**|**Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization**|Yoonhyeok Choi et.al.|[2612.01596](http://arxiv.org/abs/2612.01596)|null|
+|**2026-12-01**|**Anchor4D: Geodesic-Aware Attention for Video-Driven Mesh Animation**|Tianhang Cheng et.al.|[2612.01125](http://arxiv.org/abs/2612.01125)|null|
+|**2026-12-01**|**3D Manipulation Sketches Make Robot Data Generation Controllable**|Yangtao Chen et.al.|[2612.01057](http://arxiv.org/abs/2612.01057)|null|
+|**2026-12-01**|**ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation**|Lorenzo Mandelli et.al.|[2612.00865](http://arxiv.org/abs/2612.00865)|null|
+|**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Lixuan He et.al.|[2612.00657](http://arxiv.org/abs/2612.00657)|null|
+|**2026-12-02**|**Perceptive whole-body loco-manipulation in the wild**|Aravind Elanjimattathil Vijayan et.al.|[2612.00607](http://arxiv.org/abs/2612.00607)|null|
+|**2026-12-02**|**Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot**|Saeed Ghorbani et.al.|[2612.00551](http://arxiv.org/abs/2612.00551)|null|
 |**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|null|
-|**2026-11-30**|**Semantic Delta Tokens for Autoregressive Video Generation**|Liyu Jia et.al.|[2611.40891](http://arxiv.org/abs/2611.40891)|null|
+|**2026-12-01**|**Semantic Delta Tokens for Autoregressive Video Generation**|Liyu Jia et.al.|[2611.40891](http://arxiv.org/abs/2611.40891)|null|
 |**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|null|
 |**2026-11-30**|**An intact blood-wall interface as a transport readout of ejection fraction in echocardiography**|Xuan Lin et.al.|[2611.40665](http://arxiv.org/abs/2611.40665)|null|
 |**2026-11-30**|**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**|Hanxiao Jiang et.al.|[2611.40331](http://arxiv.org/abs/2611.40331)|null|
@@ -26,7 +57,7 @@ layout: default
 |**2026-11-27**|**Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation**|Liang Dong et.al.|[2611.37479](http://arxiv.org/abs/2611.37479)|null|
 |**2026-11-27**|**Social Interaction Video Generation Needs a Social Plan**|Hamza Tahboub et.al.|[2611.37376](http://arxiv.org/abs/2611.37376)|null|
 |**2026-11-27**|**From Matching to Generation: Learning Hierarchical Semantic Motion IDs for Generative Text-to-Motion Retrieval**|Yizhou Chen et.al.|[2611.36827](http://arxiv.org/abs/2611.36827)|null|
-|**2026-11-26**|**HiT: Human Inertial Transformer**|Jiawei Zhang et.al.|[2611.36562](http://arxiv.org/abs/2611.36562)|null|
+|**2026-12-03**|**HiT: Human Inertial Transformer**|Yiquan Li et.al.|[2611.36562](http://arxiv.org/abs/2611.36562)|null|
 |**2026-11-26**|**Frequency-Aware Text-to-Motion Generation**|Dang Dinh Nguyen et.al.|[2611.35805](http://arxiv.org/abs/2611.35805)|null|
 |**2026-11-26**|**RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring**|Sicheng Yang et.al.|[2611.35700](http://arxiv.org/abs/2611.35700)|null|
 |**2026-11-25**|**SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation**|Xincheng Shuai et.al.|[2611.34461](http://arxiv.org/abs/2611.34461)|null|
@@ -58,7 +89,7 @@ layout: default
 |**2026-11-22**|**Low Vibration Closed-Cycle Flow Cryostat for Ion-Cavity Experiments**|Andrew Laugharn et.al.|[2611.29785](http://arxiv.org/abs/2611.29785)|null|
 |**2026-11-21**|**PIAE: Physics-Informed Continuous Autoencoding for Compact 3D Human Motion**|Osama Alshammari et.al.|[2611.28922](http://arxiv.org/abs/2611.28922)|null|
 |**2026-11-21**|**CHORD: Closed-loop Human-Object Rectified-flow Decomposition**|Yi Wang et.al.|[2611.28682](http://arxiv.org/abs/2611.28682)|null|
-|**2026-11-20**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Yang Liu et.al.|[2611.27513](http://arxiv.org/abs/2611.27513)|null|
+|**2026-12-02**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Yang Liu et.al.|[2611.27513](http://arxiv.org/abs/2611.27513)|null|
 |**2026-11-23**|**Zing-1.0: A Playable World System Built on Controllable Rendering**|Wenbo Zhang et.al.|[2611.27336](http://arxiv.org/abs/2611.27336)|null|
 |**2026-11-19**|**JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own**|Shibo Zhou et.al.|[2611.26503](http://arxiv.org/abs/2611.26503)|null|
 |**2026-11-19**|**Frequency-Synchronized Boundary Coupling for Training-Free Multi-Prompt Long Video Generation**|Yipan Xu et.al.|[2611.26098](http://arxiv.org/abs/2611.26098)|null|
@@ -120,6 +151,7 @@ layout: default
 |**2026-10-30**|**Movens-Zero: Scaling Humanoid Motion Foundation Models with Large-Scale Human Videos**|Wendong Bu et.al.|[2610.41877](http://arxiv.org/abs/2610.41877)|null|
 |**2026-10-30**|**Long-term variability of the 35-day cycle in Her X-1**|Vladislav Revnivtsev et.al.|[2610.41734](http://arxiv.org/abs/2610.41734)|null|
 |**2026-10-30**|**Hawkeye: Reading Illegible Text with Vision Language Models**|Brian Tang et.al.|[2610.41254](http://arxiv.org/abs/2610.41254)|null|
+|**2026-12-01**|**CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic**|Yijia Fan et.al.|[2610.40799](http://arxiv.org/abs/2610.40799)|null|
 |**2026-10-29**|**Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception**|Kazuki Takahashi et.al.|[2610.39314](http://arxiv.org/abs/2610.39314)|null|
 |**2026-10-28**|**StepControl: Long-Horizon Human Motion Generation from Foot-Contact Schedules**|Hojun Jang et.al.|[2610.38153](http://arxiv.org/abs/2610.38153)|null|
 |**2026-10-27**|**A Spin on Radiation Reaction with Cuts**|Asaad Elkhidir et.al.|[2610.37603](http://arxiv.org/abs/2610.37603)|null|
@@ -362,7 +394,7 @@ layout: default
 |**2026-08-11**|**Sekai2: From World Exploration to Interactive World Modeling**|Kang He et.al.|[2608.09449](http://arxiv.org/abs/2608.09449)|null|
 |**2026-08-11**|**Bootstrapping Vision-Language Model for Hysteroscopic Surgical Scene Segmentation**|Jun Huang et.al.|[2608.09302](http://arxiv.org/abs/2608.09302)|null|
 |**2026-08-10**|**RAGMesh with FaME-G2E: Long-Form Text-Driven 3D Face Generation and Editing**|Hao Li et.al.|[2608.09186](http://arxiv.org/abs/2608.09186)|null|
-|**2026-08-10**|**UniMoFlow: Grounding Instruction-Driven 3D Human Motion Editing in Generation**|Yilei Hua et.al.|[2608.09143](http://arxiv.org/abs/2608.09143)|null|
+|**2026-12-03**|**UniMoFlow: Grounding Instruction-Driven 3D Human Motion Editing in Generation**|Yilei Hua et.al.|[2608.09143](http://arxiv.org/abs/2608.09143)|null|
 |**2026-08-10**|**Bridging the Gap Between Semantics and Reconstruction:Unifying Sign Language Translation and Production**|Xiao Liu et.al.|[2608.09045](http://arxiv.org/abs/2608.09045)|null|
 |**2026-08-09**|**Goal-oriented Navigation Instruction Generation with Tour Video Priors**|Fangdi Li et.al.|[2608.08596](http://arxiv.org/abs/2608.08596)|null|
 |**2026-08-08**|**MRBench: A Comprehensive Benchmark for Human Motion-Text Retrieval**|Fulong Liu et.al.|[2608.07993](http://arxiv.org/abs/2608.07993)|null|
@@ -516,9 +548,9 @@ layout: default
 |**2026-11-20**|**KV-Control: Parameter-Efficient K/V Injection for Trajectory-Controlled Text-to-Motion**|Tengjiao Sun et.al.|[2606.05624](http://arxiv.org/abs/2606.05624)|null|
 |**2026-06-03**|**Controllable Dynamic 3D Shape Generation via 3D Trajectories and Text**|Jaeyeong Kim et.al.|[2606.05162](http://arxiv.org/abs/2606.05162)|null|
 |**2026-06-03**|**NextMotionQA: Benchmarking and Judging Human Motion Understanding with Vision-Language Models**|Yong Cao et.al.|[2606.04773](http://arxiv.org/abs/2606.04773)|null|
-|**2026-06-01**|**Hand Trajectory Fusion for Egocentric Natural Language Query Grounding**|Enmin Zhong et.al.|[2606.02962](http://arxiv.org/abs/2606.02962)|null|
+|**2026-12-02**|**Hand Trajectory Fusion for Egocentric Natural Language Query Grounding**|Enmin Zhong et.al.|[2606.02962](http://arxiv.org/abs/2606.02962)|null|
 |**2026-09-24**|**Auteur: Language-Driven Cinematographic Framing for Human-Centric Video Generation**|Muhammed Burak Kizil et.al.|[2606.01900](http://arxiv.org/abs/2606.01900)|null|
-|**2026-11-23**|**FlatVPR: Plug-and-play Geo-linear Residual Adapter for Geometric Rectification of Foundation Model Feature Manifolds**|Rai Hisada et.al.|[2606.01734](http://arxiv.org/abs/2606.01734)|null|
+|**2026-12-02**|**FlatVPR: Plug-and-play Geo-linear Residual Adapter for Geometric Rectification of Foundation Model Feature Manifolds**|Rai Hisada et.al.|[2606.01734](http://arxiv.org/abs/2606.01734)|null|
 |**2026-11-03**|**Conditional Collapse in Sign Language Production: A Diagnostic and a Coverage Argument**|Rui Hong et.al.|[2606.01643](http://arxiv.org/abs/2606.01643)|null|
 |**2026-05-31**|**TECCI: Tricky Edits of Collected and Curated Images**|Aishwarya Agrawal et.al.|[2606.01213](http://arxiv.org/abs/2606.01213)|null|
 |**2026-05-31**|**Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing**|Gyojin Han et.al.|[2606.01014](http://arxiv.org/abs/2606.01014)|null|
